@@ -23,7 +23,7 @@ My coursework covers DOM event handling in JavaScript, typed functions in TypeSc
 | [SQL exercises](https://github.com/jonpetr/sj24-25-2ahwii-infiswp/tree/main/2025-03-018infi) | Queries for sales, customer visits and relational data. |
 | [School quiz feature branch](https://github.com/Die-Spengergasse/quiz-2ahwii-sj2425/commit/4d392b2b1f6bca057b27e08f368eb8992280886d) | Team contribution implementing question-count selection and requiring an answer before advancing. |
 
-## Planned projects
+## Projects
 
-- **Financial Risk Simulator** · Planned Python project for Monte Carlo simulation and quantitative portfolio risk analysis.
+- **Financial Risk Simulator** · Prototype. A Python and Streamlit dashboard for Monte Carlo portfolio risk analysis, with automated tests. The source repository is currently private.
 - **[Excel Web Application](https://github.com/jonpetr/excel-website)** · Planned TypeScript spreadsheet with a calculation engine, formula evaluation and CSV import and export.
